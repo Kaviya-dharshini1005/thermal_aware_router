@@ -1,10 +1,5 @@
 # Thermal-Aware 3D Network-on-Chip (NoC) Router on FPGA
 
-[![Platform](https://shields.io)](#fpga-implementation--resource-utilization)
-[![HDL](https://shields.io)](#fpga-implementation--resource-utilization)
-[![Toolchain](https://shields.io)](#reproducing-the-build-vivado)
-[![Clock](https://shields.io)](#fpga-implementation--resource-utilization)
-
 A lightweight, synthesizable **3D Network-on-Chip (NoC) router** written in Verilog and validated on a **Digilent Arty S7 FPGA**. The architecture mitigates thermal hotspots in 3D stacked ICs using a **sensorless digital thermal estimation model**, **Dynamic Multi-Parameter Rerouting (DMPR)**, and **Progressive Thermal Throttling (PTT)**—achieving **95% hotspot-avoidance effectiveness** under simulated thermal stress with **0 BRAM and 0 DSP overhead**.
 
 ---
