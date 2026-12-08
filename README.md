@@ -84,7 +84,7 @@ Synthesized and implemented on the **Digilent Arty S7 (Spartan-7)** using **Xili
 
 ## Simulation & Hardware Verification
 
-> *Tip: Embed your actual PNG waveforms directly using Markdown image syntax so they render on GitHub!*
+> 
 
 * **RTL Waveform Verification:** Validates dynamic port switching and PTT activation when synthetic packet bursts drive the digital thermal register past $T_{\text{warn}}$ and $T_{\text{crit}}$.
   * ![Simulation Waveform](simulations/waveform_results.png)
@@ -111,4 +111,4 @@ Synthesized and implemented on the **Digilent Arty S7 (Spartan-7)** using **Xili
 
 **Kaviya Dharshini G**  
 B.E. Electronics Engineering (VLSI Specialization) | Chennai Institute of Technology  
-[GitHub](https://github.com) • [LinkedIn](https://linkedin.com)
+
