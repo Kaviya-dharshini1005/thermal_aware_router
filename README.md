@@ -97,7 +97,7 @@ Synthesized and implemented on the **Digilent Arty S7-50 (`xc7s50csga324-1`)** u
 ## Simulation & Hardware Verification
 
 * **Vivado Behavioral Simulation Waveform:** Validates real-time port switching (`route = 001 -> 010`) and progressive thermal throttling activation (`throttle = 1`) as temperature crosses thresholds.
-  ![Vivado Simulation Waveform](docs/simulation-waveform.png)
+  ![Vivado Simulation Waveform](docs/simulation waveform.png)
 
 * **Post-Implementation FPGA Utilization (Arty S7-50):** Confirms 14 Slice LUTs (0.04%) and 37 Flip-Flops (0.06%) with zero BRAM/DSP overhead.
   ![Vivado Resource Utilization](docs/vivado-utilization.png)
