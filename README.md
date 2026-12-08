@@ -77,17 +77,6 @@ Synthesized and implemented on the **Digilent Arty S7 (Spartan-7)** using **Xili
 
 ---
 
-## Simulation & Hardware Verification
-
-> 
-
-* **RTL Waveform Verification:** Validates dynamic port switching and PTT activation when synthetic packet bursts drive the digital thermal register past $T_{\text{warn}}$ and $T_{\text{crit}}$.
-  * ![Simulation Waveform](simulations/waveform_results.png)
-* **System Architecture & Thermal Curves:**
-  * ![Architecture Overview](docs/architecture.png)
-  * ![Thermal Model Response](docs/thermal-model.png)
-
----
 ## FPGA Implementation & Resource Utilization
 
 Synthesized and implemented on the **Digilent Arty S7-50 (`xc7s50csga324-1`)** using **Xilinx Vivado**:
@@ -102,6 +91,24 @@ Synthesized and implemented on the **Digilent Arty S7-50 (`xc7s50csga324-1`)** u
 | **Block RAM / DSP** | **0** | 75 / 120 | **0.00%** | Zero memory or DSP macro dependency |
 | **Operating Frequency** | **100 MHz** | — | Timing Met | Positive Worst Negative Slack (WNS > 0) |
 | **Hotspot Avoidance** | **95%** | — | Verified | Evaluated under synthetic thermal & traffic stress |
+
+---
+
+## Simulation & Hardware Verification
+
+* **Vivado Behavioral Simulation Waveform:** Validates real-time port switching (`route = 001 -> 010`) and progressive thermal throttling activation (`throttle = 1`) as temperature crosses thresholds.
+  ![Vivado Simulation Waveform](docs/simulation-waveform.png)
+
+* **Post-Implementation FPGA Utilization (Arty S7-50):** Confirms 14 Slice LUTs (0.04%) and 37 Flip-Flops (0.06%) with zero BRAM/DSP overhead.
+  ![Vivado Resource Utilization](docs/vivado-utilization.png)
+
+* **Physical Hardware Setup (Digilent Arty S7-50):**
+  ![Arty S7 Hardware Setup](docs/results.jpeg)
+
+* **System Architecture & Thermal Curves:**
+  ![System Architecture](docs/architecture.png)
+  ![Thermal Model Response](docs/thermal-model.png)
+
 ## Reproducing the Build (Vivado)
 
 1. Clone this repository:
