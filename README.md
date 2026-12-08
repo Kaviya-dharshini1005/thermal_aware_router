@@ -93,7 +93,20 @@ Synthesized and implemented on the **Digilent Arty S7 (Spartan-7)** using **Xili
   * ![Thermal Model Response](docs/thermal-model.png)
 
 ---
+## FPGA Implementation & Resource Utilization
 
+Synthesized and implemented on the **Digilent Arty S7-50 (`xc7s50csga324-1`)** using **Xilinx Vivado**:
+
+| Resource / Metric | Used | Available | Utilization | Notes |
+| :--- | :---: | :---: | :---: | :--- |
+| **Slice LUTs** | **14** | 32,600 | **0.04%** | Pure combinational routing & threshold logic |
+| **Slice Registers (FFs)** | **37** | 65,200 | **0.06%** | Thermal accumulator, clock divider & state registers |
+| **Occupied Slices** | **13** | 8,150 | **0.16%** | Ultra-low per-node area overhead |
+| **Bonded IOBs** | **10** | 210 | **4.76%** | Switches, buttons & status LEDs |
+| **BUFGCTRL** | **1** | 32 | **3.13%** | Global clock buffer |
+| **Block RAM / DSP** | **0** | 75 / 120 | **0.00%** | Zero memory or DSP macro dependency |
+| **Operating Frequency** | **100 MHz** | — | Timing Met | Positive Worst Negative Slack (WNS > 0) |
+| **Hotspot Avoidance** | **95%** | — | Verified | Evaluated under synthetic thermal & traffic stress |
 ## Reproducing the Build (Vivado)
 
 1. Clone this repository:
