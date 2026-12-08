@@ -111,7 +111,8 @@ Synthesized and implemented on the **Digilent Arty S7-50 (`xc7s50csga324-1`)** u
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com<your-repo-name>.git
+   git clone https://github.comthermal_aware_router
+.git
    ```
 2. Launch **Xilinx Vivado** and create a new RTL project targeting the **Arty S7** board.
 3. Add all Verilog source files from `src/` and testbenches from `sim/`.
